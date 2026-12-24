@@ -1,0 +1,17 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Copyright (c) 2026 Alexander Stephen Donahue
+Independent Researcher, Spokane, Washington, USA
+ORCID: https://orcid.org/0009-0006-8168-9648
+
+All manuscripts, documentation, LaTeX sources (`paper/`), frozen PDFs (`dist/`),
+audit documentation (`CLAIMS.md`, `STATEMENT_FIDELITY.md`, `LIMITATIONS.md`,
+`REPLICATION.md`, `README.md`), and bibliography files in this repository are
+licensed under the Creative Commons Attribution 4.0 International Public License
+(CC-BY-4.0).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Code files (`Wave8Apex/`, `Wave8Apex.lean`, `Challenge.lean`, `Solution.lean`,
+`VerifyAxioms.lean`, `scripts/`, `.github/`) are licensed under the Apache
+License, Version 2.0 (see `LICENSE`).

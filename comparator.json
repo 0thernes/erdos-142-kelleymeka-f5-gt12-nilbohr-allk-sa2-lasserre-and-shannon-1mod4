@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "solve_C1",
+    "solve_C2",
+    "solve_C3",
+    "solve_C4",
+    "solve_C5",
+    "solve_C6",
+    "solve_C7",
+    "solve_C8",
+    "solve_C9",
+    "solve_C10",
+    "solve_C11",
+    "solve_C12",
+    "solve_C13",
+    "solve_C14",
+    "solve_C15"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "zero_mathlib": true,
+  "auto_implicit": false
+}

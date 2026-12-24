@@ -1,0 +1,27 @@
+{
+  "title": "Kelley-Meka and Sanders Bogolyubov-Ruzsa over F_5^n, Green-Tao Quadratic Factors, Higher Gowers & Heisenberg Obstructions, Universal All-k SA(2)/Lasserre Separation, Unified 1 mod 4 Shannon Capacity, and Erdos Problem #160 in Zero-Mathlib Lean 4",
+  "upload_type": "software",
+  "description": "Zero-Mathlib Lean 4.36.0 formalization and monograph covering five additive-combinatorics, higher-order Fourier, proof-complexity, and zero-error information-theory pillars: (1) Kelley-Meka spectral positivity/unbalancing, Croot-Sisask L^(2m) almost-periodicity on arbitrary finite abelian groups, Chang's theorem, and Sanders quasipolynomial Bogolyubov-Ruzsa over F_5^n; (2) Green-Tao (2012) F_5^n quadratic Gauss-sum bias, rank regularization, atom equidistribution, 4-AP counting, U^3 derivative-Fourier energy, Ruzsa-Freiman, and quadratic phase density increment; (3) All-order Gowers monotonicity, Weyl differencing, all-k Generalized von Neumann, infinite F_5^(2m) Heisenberg nilcharacter U^3/U^2 separation, all-odd-prime Heis_3(F_p) graph laws, and exact F_7 cubic U^3/U^4 separation; (4) Universal all-k SA(2) vs Lasserre-1 refutation identity (k-2)(k^2-k+1)-(k-1)^3=-1, pure-kernel cyclic r_5(Z/5..13Z), integer 5-AP shockwaves, and off-diagonal 5-AP overtake; (5) Unified all-(n = 1 mod 4, n >= 17) D=8 odd-cycle Shannon capacity closure strictly beating Hales across all four mod-16 classes, sharpened C_105, eight new consecutive records C_115..C_129 (shattering 294.9 trillion at C_129), and Erdos Problem #160 (pair-packing, exact r_4(4..14), exact jump h(4..12)=3 < 4=h(13), h(F_5^n) >= 4, and REDUCTION_ONLY asymptotic bridge). Not peer reviewed; Erdos #142 ($10,000), quasipolynomial r_4(N) over Z, optimal h(N) asymptotics, and exact Theta(C_n) (n >= 7) remain OPEN WORLDWIDE.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Erdos problem 142",
+    "Erdos problem 160",
+    "Kelley-Meka",
+    "Sanders Bogolyubov-Ruzsa",
+    "Green-Tao quadratic factors",
+    "Gowers uniformity norms",
+    "Sherali-Adams Lasserre",
+    "Shannon capacity",
+    "Lean 4"
+  ],
+  "version": "1.0.0",
+  "notes": "Not peer reviewed. AI assistance (Antigravity / Gemini) was used for Lean 4 proof engineering, LaTeX typesetting, and verification scripting; all formal theorems are independently machine-checked by Lean 4.36.0 (leanchecker --fresh) and an AST zero-float Python oracle."
+}

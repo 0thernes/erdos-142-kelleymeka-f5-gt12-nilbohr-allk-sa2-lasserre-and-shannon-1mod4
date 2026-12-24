@@ -1,0 +1,37 @@
+schema_version: "1.0"
+project: "erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4"
+namespace: "Wave8Apex"
+author:
+  name: "Alexander Stephen Donahue"
+  orcid: "0009-0006-8168-9648"
+  affiliation: "Independent Researcher, Spokane, Washington, USA"
+  email: "0_0@0thernes.art"
+repository: "https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4"
+license_code: "Apache-2.0"
+license_docs: "CC-BY-4.0"
+lean_toolchain: "leanprover/lean4:v4.36.0"
+zero_mathlib: true
+auto_implicit: false
+warning_as_error: true
+permitted_axioms:
+  - "propext"
+  - "Classical.choice"
+  - "Quot.sound"
+forbidden_features:
+  - "sorry"
+  - "admit"
+  - "native_decide"
+  - "Lean.ofReduceBool"
+  - "Lean.trustCompiler"
+  - "custom axioms"
+palomar:
+  challenge_module: "Challenge"
+  solution_module: "Solution"
+  comparator_config: "comparator.json"
+  crown_count: 15
+audit_status:
+  peer_reviewed: false
+  mega_atlas_grand_problems_retired: 0
+  erdos_142_status: "OPEN WORLDWIDE"
+  erdos_160_asymptotics_status: "OPEN WORLDWIDE"
+  exact_shannon_capacity_cn_ge_7: "OPEN WORLDWIDE"

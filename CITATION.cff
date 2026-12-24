@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or monograph, please cite it as below."
+type: software
+title: "Kelley-Meka and Sanders Bogolyubov-Ruzsa over F_5^n, Green-Tao Quadratic Factors, Higher Gowers & Heisenberg Obstructions, Universal All-k SA(2)/Lasserre Separation, Unified 1 mod 4 Shannon Capacity, and Erdos Problem #160 in Zero-Mathlib Lean 4"
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+    email: "0_0@0thernes.art"
+repository-code: "https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4"
+url: "https://github.com/0thernes/erdos-142-kelleymeka-f5-gt12-nilbohr-allk-sa2-lasserre-and-shannon-1mod4"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - "Erdos problem 142"
+  - "Erdos problem 160"
+  - "Kelley-Meka"
+  - "Sanders Bogolyubov-Ruzsa"
+  - "Green-Tao quadratic factors"
+  - "Gowers uniformity norms"
+  - "Sherali-Adams Lasserre hierarchy"
+  - "Shannon capacity of odd cycles"
+  - "Lean 4"
+  - "zero-Mathlib"
